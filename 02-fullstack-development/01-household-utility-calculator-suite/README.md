@@ -4,7 +4,7 @@ A web-based calculator suite built with HTML, CSS, and JavaScript to help users 
 
 ## Live Demo
 
-🔗 GitHub Pages: 
+🔗 [Live Demo](https://zesty-gumption-63673b.netlify.app)
 
 ---
 
